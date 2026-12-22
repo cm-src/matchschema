@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T01:41:16.997085+00:00",
+  "updated": "2026-12-22T12:17:49.746351+00:00",
   "timezone": "Europe/Stockholm",
-  "scoresChecked": "2026-12-21T01:41:16.996838+00:00",
+  "scoresChecked": "2026-12-22T12:17:49.746236+00:00",
   "games": [
     {
       "id": "pro-mce-32730956",
@@ -605,11 +605,7 @@
       "location": "Tellusborgshallarna 3",
       "start": "2026-12-18T20:00:00+01:00",
       "end": "2026-12-18T21:30:00+01:00",
-      "url": "https://www.profixio.com/app/lx/match/32731458",
-      "score": {
-        "home": 80,
-        "away": 46
-      }
+      "url": "https://www.profixio.com/app/lx/match/32731458"
     },
     {
       "id": "pro-mce-32731460",
@@ -637,11 +633,7 @@
       "location": "Ulvsunda A",
       "start": "2026-12-20T13:45:00+01:00",
       "end": "2026-12-20T15:15:00+01:00",
-      "url": "https://www.profixio.com/app/lx/match/32731407",
-      "score": {
-        "home": 70,
-        "away": 50
-      }
+      "url": "https://www.profixio.com/app/lx/match/32731407"
     },
     {
       "id": "pro-mce-32757251",
